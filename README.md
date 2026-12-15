@@ -23,7 +23,7 @@ Every decision is scored across two tracks:
 
 Because the technically correct answer delivered badly is still a failed ticket.
 
-## Inside 0.1.0
+## Inside 0.1.1
 
 - **20 branching scenarios** across 10 categories (networking, security, printers, email, hardware, change management, comms, backup, escalation, onboarding) and four priority tiers — P1 critical down to P4 routine judgment calls. Choices have consequences: different paths, different endings.
 - **A living ticket queue**: 8 tickets a day, balanced by priority and length, rotated daily with a "pull more" refresh. Short, medium, and long scenarios so a session fits the time you have.
@@ -77,11 +77,13 @@ It is especially useful for teaching:
 
 ## Android Release
 
-Android APKs are available from GitHub Releases:
+Version 0.1.1 updates the source and optional content server. The most recent
+published Android APK remains [0.1.0](https://github.com/Spillers-Technology/OpsQuest/releases/tag/v0.1.0).
+Version code 7 is reserved for a separately verified Android build.
 
 - Package: `com.opsquest.app`
-- Current version name: `0.1.0`
-- Current version code: `6`
+- Published APK version: `0.1.0`
+- Published APK version code: `6`
 - Releases: <https://github.com/Spillers-Technology/OpsQuest/releases>
 
 ## Run Locally

@@ -49,7 +49,7 @@ spec:
         fsGroup: 1000
       containers:
         - name: server
-          image: ghcr.io/spillers-technology/opsquest-server:0.1.0
+          image: ghcr.io/spillers-technology/opsquest-server:0.1.1
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
