@@ -7,9 +7,21 @@ running log kept during development, so early entries are coarser than
 later ones will be.
 
 The project uses the version name in `package.json` / `app.json`
-(`0.1.0`, Android version code `6`), tagged in git as `v0.1.0`.
+with a matching git tag and a separate Android version code.
 
 ## [Unreleased]
+
+## [0.1.1] - 2026-12-15
+
+- Update the optional content server to Fastify 5.12.9 and @fastify/static
+  10.1.12. Refresh URI parsing, routing and XML dependencies. The deployment
+  manifest selects the 0.1.1 server image.
+- Refresh compatible dependencies in the Expo SDK 53 lockfile, including
+  cross-spawn, shell-quote, ws, node-forge, tar and Undici. Remaining Expo
+  dependency work is tracked in [#7](https://github.com/Spillers-Technology/OpsQuest/issues/7).
+- This is a source and content server release. The last Android APK is
+  [0.1.0](https://github.com/Spillers-Technology/OpsQuest/releases/tag/v0.1.0).
+  No APK is attached to this release.
 
 - Internal documentation upkeep: refreshed `HANDOFF.md` to match the
   shipped 0.1.0 state and marked an obsolete backend guardrail note as
